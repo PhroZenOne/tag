@@ -1,0 +1,13 @@
+(footprint "Motor_Pads_2x1.5x2.0"
+  (version 20240108)
+  (generator "tracker_gen")
+  (layer "F.Cu")
+  (descr "Two pads for a coin vibration motor with wire leads (red = +, pad 1)")
+  (attr smd)
+  (property "Reference" "REF**" (at 0 -2 0) (layer "F.SilkS") (uuid "cc45f805-9f8e-421f-b8b9-be81b3d441f3") (effects (font (size 0.6 0.6) (thickness 0.1))))
+  (property "Value" "Motor_Pads_2x1.5x2.0" (at 0 2 0) (layer "F.Fab") (uuid "7a736942-0b70-48a2-80ba-f98e78ce1d7b") (effects (font (size 0.6 0.6) (thickness 0.1))))
+  (pad "1" smd rect (at -1.5 0) (size 1.5 2.0) (layers "F.Cu" "F.Mask") (uuid "28dcb237-07c5-4aef-a87a-ba3ccecf11de"))
+  (pad "2" smd rect (at 1.5 0) (size 1.5 2.0) (layers "F.Cu" "F.Mask") (uuid "0715702f-a48f-466b-ad74-87ec91e86d1d"))
+  (fp_rect (start -2.500 -1.250) (end 2.500 1.250) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd") (uuid "a7c7f874-44aa-4784-9a6f-2ac6366e9492"))
+  (fp_text user "+" (at -1.5 -1.8 0) (layer "F.SilkS") (uuid "30b53ecb-9383-44d6-ac78-a352e698dfd2") (effects (font (size 0.8 0.8) (thickness 0.12))))
+)
